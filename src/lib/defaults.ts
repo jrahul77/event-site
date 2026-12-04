@@ -7,14 +7,14 @@ export const APP_CONFIG = {
   frontendPort: 3004,
   navShowcaseLabel: "Packages & Venues",
   theme: {
-  "heroBg": "from-[#2E1065] via-[#4C1D95] to-[#701A75]",
-  "accentBg": "bg-rose-600 hover:bg-rose-700 text-white",
-  "accentText": "text-rose-600",
-  "accentSoft": "bg-rose-50 text-rose-800 border-rose-200",
-  "badgeDark": "bg-rose-400/15 text-rose-200 border-rose-400/30",
-  "surfaceTint": "bg-purple-50/30",
-  "primaryHex": "#4C1D95",
-  "accentHex": "#E11D48"
+  "heroBg": "from-[#09090B] via-[#120A1E] to-[#09090B]",
+  "accentBg": "bg-gradient-to-r from-violet-500 to-fuchsia-500 hover:from-violet-400 hover:to-fuchsia-400 text-white",
+  "accentText": "text-violet-400",
+  "accentSoft": "bg-violet-500/10 text-violet-300 border-violet-500/25",
+  "badgeDark": "bg-white/[0.05] text-fuchsia-300 border-white/15",
+  "surfaceTint": "bg-[#09090B]",
+  "primaryHex": "#A855F7",
+  "accentHex": "#EC4899"
 },
   inquiryTypes: [
   {
@@ -246,8 +246,8 @@ export const DEFAULT_CMS: CmsContent = {
     "twitter": "https://x.com/event_erp",
     "instagram": "https://instagram.com/event.erp"
   },
-  "primary_color": "#4C1D95",
-  "accent_color": "#E11D48"
+  "primary_color": "#A855F7",
+  "accent_color": "#EC4899"
 };
 
 export const FALLBACK_ERP: Record<string, any> = {
