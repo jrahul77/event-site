@@ -83,7 +83,7 @@ export function ErpShowcase({ erp }: { erp: Record<string, any> }) {
                     Starting From
                   </div>
                   <div className="font-display text-2xl font-extrabold bg-gradient-to-r from-violet-300 via-fuchsia-300 to-pink-300 bg-clip-text text-transparent">
-                    ₹{Number(pkg.base_price || 0).toLocaleString("en-IN")}
+                    ${Number(pkg.base_price || 0).toLocaleString("en-US")}
                   </div>
                 </div>
                 <Link
@@ -132,7 +132,7 @@ export function ErpShowcase({ erp }: { erp: Record<string, any> }) {
 
               <div className="pt-4 border-t border-white/10 flex items-center justify-between gap-3">
                 <div className="font-display text-lg font-extrabold text-fuchsia-300">
-                  ₹{Number(v.rental_cost_per_day || 0).toLocaleString("en-IN")}
+                  ${Number(v.rental_cost_per_day || 0).toLocaleString("en-US")}
                   <span className="font-sans text-xs font-normal text-zinc-500">/day</span>
                 </div>
                 <Link
@@ -195,7 +195,7 @@ export function ErpShowcase({ erp }: { erp: Record<string, any> }) {
                 </div>
                 <div className="text-right shrink-0">
                   <div className="font-display text-lg font-extrabold bg-gradient-to-r from-violet-300 to-fuchsia-300 bg-clip-text text-transparent">
-                    ₹{Number(m.per_plate_cost || 0).toLocaleString("en-IN")}
+                    ${Number(m.per_plate_cost || 0).toLocaleString("en-US")}
                   </div>
                   <span className="block text-[10px] uppercase tracking-wider font-medium text-zinc-500">
                     per plate
