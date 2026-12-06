@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Syne, Inter } from "next/font/google";
 import "./globals.css";
+import { BRAND_LOGO_TEXT } from "@/lib/defaults";
 
 const fontDisplay = Syne({
   subsets: ["latin"],
@@ -17,9 +18,9 @@ const fontBody = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "thrumble.event — Turnkey Event Production, Luxury Weddings & Corporate Summits ERP",
+  title: `${BRAND_LOGO_TEXT} — Turnkey Event Production, Luxury Weddings & Corporate Summits ERP`,
   description:
-    "Browse curated event packages, signature venues, bespoke decor themes, and gourmet catering menus powered directly by our thrumble.event Production ERP.",
+    `Browse curated event packages, signature venues, bespoke decor themes, and gourmet catering menus powered directly by our ${BRAND_LOGO_TEXT} Production ERP.`,
 };
 
 export default function RootLayout({

@@ -1,8 +1,15 @@
 import type { CmsContent } from "./types";
 
+export const BRAND_LOGO_TEXT =
+  process.env.NEXT_PUBLIC_LOGO_TEXT?.trim() || "ThemeStacker Event";
+
+export const FOOTER_CREDITS =
+  process.env.NEXT_PUBLIC_FOOTER_CREDITS?.trim() || "Copyright ThemeStacker";
+
 export const APP_CONFIG = {
   slug: "event",
-  brand: "thrumble.event",
+  brand: BRAND_LOGO_TEXT,
+  footerCredits: FOOTER_CREDITS,
   defaultApiUrl: "http://127.0.0.1:8004",
   frontendPort: 3004,
   navShowcaseLabel: "Packages & Venues",
@@ -75,14 +82,14 @@ export const APP_CONFIG = {
 } as const;
 
 export const DEFAULT_CMS: CmsContent = {
-  "site_name": "thrumble.event",
+  "site_name": BRAND_LOGO_TEXT,
   "tagline": "Turnkey Event Production, Luxury Weddings & Corporate Summits ERP",
-  "logo_text": "thrumble.event",
+  "logo_text": BRAND_LOGO_TEXT,
   "announcement_bar": "Booking 2026-27 Destination Weddings, Corporate Summits & Live Concerts \u2014 Request a Custom Proposal!",
   "announcement_active": true,
   "hero_badge": "Turnkey Production House \u2022 Live Venue & Event ERP",
   "hero_title": "Unforgettable Galas, Summits & Celebrations \u2014 Engineered to Perfection",
-  "hero_subtitle": "Browse curated event packages, signature venues, bespoke decor themes, and gourmet catering menus powered directly by our thrumble.event Production ERP.",
+  "hero_subtitle": `Browse curated event packages, signature venues, bespoke decor themes, and gourmet catering menus powered directly by our ${BRAND_LOGO_TEXT} Production ERP.`,
   "hero_cta_text": "Request Event Proposal",
   "hero_cta_link": "/contact",
   "hero_secondary_cta_text": "Explore Venues & Packages",
@@ -151,7 +158,7 @@ export const DEFAULT_CMS: CmsContent = {
     }
   ],
   "showcase_title": "Live Event Packages, Signature Venues & Production Themes",
-  "showcase_subtitle": "Loaded straight from our thrumble.event Laravel ERP \u2014 compare turnkey packages, check venue capacities, and explore decor & catering concepts.",
+  "showcase_subtitle": `Loaded straight from our ${BRAND_LOGO_TEXT} Laravel ERP \u2014 compare turnkey packages, check venue capacities, and explore decor & catering concepts.`,
   "testimonials_json": [
     {
       "name": "Lauren & Tyler Hayes",
@@ -178,7 +185,7 @@ export const DEFAULT_CMS: CmsContent = {
   "faq_json": [
     {
       "question": "Are the packages, venues, and themes updated from your live ERP?",
-      "answer": "Yes! Every venue, package rate, event category, decoration theme, and catering menu is served directly from thrumble.event ERP."
+      "answer": `Yes! Every venue, package rate, event category, decoration theme, and catering menu is served directly from ${BRAND_LOGO_TEXT} ERP.`
     },
     {
       "question": "How do I request a custom quotation for my event date?",
@@ -197,9 +204,9 @@ export const DEFAULT_CMS: CmsContent = {
   "cta_banner_subtitle": "Share your vision, preferred date, and guest count \u2014 our creative producers will build a bespoke proposal.",
   "cta_banner_button_text": "Start Your Proposal",
   "cta_banner_button_link": "/contact",
-  "about_title": "About thrumble.event",
+  "about_title": `About ${BRAND_LOGO_TEXT}`,
   "about_subtitle": "Where theatrical creativity meets military-grade ERP logistics.",
-  "about_story": "thrumble.event is a full-service event architecture and production house backed by our proprietary Event Management ERP. Whether orchestrating an intimate luxury celebration or a 5,000-delegate corporate summit, we unify venue booking, creative staging, vendor orchestration, asset inventory, guest hospitality, and itemized sales-tax billing into one seamless experience.",
+  "about_story": `${BRAND_LOGO_TEXT} is a full-service event architecture and production house backed by our proprietary Event Management ERP. Whether orchestrating an intimate luxury celebration or a 5,000-delegate corporate summit, we unify venue booking, creative staging, vendor orchestration, asset inventory, guest hospitality, and itemized sales-tax billing into one seamless experience.`,
   "mission": "To craft extraordinary live experiences delivered on time, on budget, and without operational stress.",
   "vision": "To redefine modern event production by pairing imaginative design with real-time digital execution.",
   "values_json": [
@@ -238,8 +245,8 @@ export const DEFAULT_CMS: CmsContent = {
   "contact_address": "8420 Melrose Place, Suite 400, Los Angeles, CA 90069",
   "business_hours": "Mon \u2013 Sat: 9:00 AM \u2013 6:30 PM PST",
   "map_embed_url": "",
-  "privacy_policy_content": "## 1. Information We Collect\nWhen you request an event proposal or contact thrumble.event, we collect your name, email, phone number, company or family name, event preferences, venue interests, and guest estimates.\n\n## 2. How We Use Inquiry & Guest Data\nWe use your information to prepare itemized quotations, verify venue availability, coordinate vetted event vendors, and manage guest RSVPs or QR gate passes for confirmed events.\n\n## 3. Confidentiality of Private & Corporate Events\nGuest lists, VIP seating charts, budgets, and corporate keynote details are kept strictly confidential within our access-controlled ERP.\n\n## 4. Partner Disclosures & US Privacy Rights\nInformation is shared only with assigned venue managers, caterers, and production partners strictly as required to execute your contracted event. We honor applicable US state privacy rights, including the California Consumer Privacy Act (CCPA).\n\n## 5. Contact Us\nFor privacy questions or data removal requests, email concierge@thrumble-event.com.",
-  "terms_of_service_content": "## 1. Proposals & Indicative Pricing\nPackage base prices, venue day rentals, and per-plate catering rates displayed from our ERP are in USD and subject to final date availability, customization, and applicable state and local sales tax.\n\n## 2. Booking Confirmation\nEvent dates and venues are locked only upon execution of a formal Event Agreement and receipt of the agreed booking deposit.\n\n## 3. Force Majeure & Rescheduling\nRescheduling, cancellation schedules, and vendor standby terms are detailed in your individual Event Contract.\n\n## 4. Creative & Media Rights\nAll moodboards, 3D stage renders, and production blueprints remain the intellectual property of thrumble.event until commissioned.\n\n## 5. Governing Law\nThese terms are governed by the laws of the State of California, subject to the jurisdiction of state and federal courts in Los Angeles County, California.",
+  "privacy_policy_content": `## 1. Information We Collect\nWhen you request an event proposal or contact ${BRAND_LOGO_TEXT}, we collect your name, email, phone number, company or family name, event preferences, venue interests, and guest estimates.\n\n## 2. How We Use Inquiry & Guest Data\nWe use your information to prepare itemized quotations, verify venue availability, coordinate vetted event vendors, and manage guest RSVPs or QR gate passes for confirmed events.\n\n## 3. Confidentiality of Private & Corporate Events\nGuest lists, VIP seating charts, budgets, and corporate keynote details are kept strictly confidential within our access-controlled ERP.\n\n## 4. Partner Disclosures & US Privacy Rights\nInformation is shared only with assigned venue managers, caterers, and production partners strictly as required to execute your contracted event. We honor applicable US state privacy rights, including the California Consumer Privacy Act (CCPA).\n\n## 5. Contact Us\nFor privacy questions or data removal requests, email concierge@thrumble-event.com.`,
+  "terms_of_service_content": `## 1. Proposals & Indicative Pricing\nPackage base prices, venue day rentals, and per-plate catering rates displayed from our ERP are in USD and subject to final date availability, customization, and applicable state and local sales tax.\n\n## 2. Booking Confirmation\nEvent dates and venues are locked only upon execution of a formal Event Agreement and receipt of the agreed booking deposit.\n\n## 3. Force Majeure & Rescheduling\nRescheduling, cancellation schedules, and vendor standby terms are detailed in your individual Event Contract.\n\n## 4. Creative & Media Rights\nAll moodboards, 3D stage renders, and production blueprints remain the intellectual property of ${BRAND_LOGO_TEXT} until commissioned.\n\n## 5. Governing Law\nThese terms are governed by the laws of the State of California, subject to the jurisdiction of state and federal courts in Los Angeles County, California.`,
   "footer_description": "Enterprise event production house & turnkey ERP for luxury weddings, corporate summits, and live experiences.",
   "social_links_json": {
     "linkedin": "https://linkedin.com/company/event-erp",
